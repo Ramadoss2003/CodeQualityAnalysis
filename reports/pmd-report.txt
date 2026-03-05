@@ -1,0 +1,67 @@
+src/main/java/com/app/CheckBookProgramm.java:7:	CommentRequired:	CommentRequired: Class comments are required
+src/main/java/com/app/CheckBookProgramm.java:7:	UseUtilityClass:	UseUtilityClass: All methods are static. Consider adding a private no-args constructor to prevent instantiation.
+src/main/java/com/app/CheckBookProgramm.java:9:	CommentRequired:	CommentRequired: Public method and constructor comments are required
+src/main/java/com/app/CheckBookProgramm.java:9:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'args' is not assigned and could be declared final
+src/main/java/com/app/controller/CheckBookController.java:19:	CommentRequired:	CommentRequired: Class comments are required
+src/main/java/com/app/controller/CheckBookController.java:22:	CommentRequired:	CommentRequired: Field comments are required
+src/main/java/com/app/controller/CheckBookController.java:25:	CommentRequired:	CommentRequired: Public method and constructor comments are required
+src/main/java/com/app/controller/CheckBookController.java:25:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'course' is not assigned and could be declared final
+src/main/java/com/app/controller/CheckBookController.java:30:	CommentRequired:	CommentRequired: Public method and constructor comments are required
+src/main/java/com/app/controller/CheckBookController.java:35:	CommentRequired:	CommentRequired: Public method and constructor comments are required
+src/main/java/com/app/controller/CheckBookController.java:35:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'id' is not assigned and could be declared final
+src/main/java/com/app/controller/CheckBookController.java:35:	ShortVariable:	ShortVariable: Avoid variables with short names like id
+src/main/java/com/app/controller/CheckBookController.java:40:	CommentRequired:	CommentRequired: Public method and constructor comments are required
+src/main/java/com/app/controller/CheckBookController.java:40:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'check' is not assigned and could be declared final
+src/main/java/com/app/controller/CheckBookController.java:40:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'id' is not assigned and could be declared final
+src/main/java/com/app/controller/CheckBookController.java:40:	ShortVariable:	ShortVariable: Avoid variables with short names like id
+src/main/java/com/app/controller/CheckBookController.java:45:	CommentRequired:	CommentRequired: Public method and constructor comments are required
+src/main/java/com/app/controller/CheckBookController.java:45:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'id' is not assigned and could be declared final
+src/main/java/com/app/controller/CheckBookController.java:45:	ShortVariable:	ShortVariable: Avoid variables with short names like id
+src/main/java/com/app/entity/Bank.java:3:	UnnecessaryImport:	UnnecessaryImport: Unused import 'java.util.List'
+src/main/java/com/app/entity/Bank.java:14:	CommentRequired:	CommentRequired: Class comments are required
+src/main/java/com/app/entity/Bank.java:14:	DataClass:	DataClass: The class 'Bank' is suspected to be a Data Class (WOC=0.000%, NOPA=0, NOAM=8, WMC=8)
+src/main/java/com/app/entity/Bank.java:14:	ShortClassName:	ShortClassName: Avoid short class names like Bank
+src/main/java/com/app/entity/Bank.java:18:	CommentRequired:	CommentRequired: Field comments are required
+src/main/java/com/app/entity/Bank.java:18:	ShortVariable:	ShortVariable: Avoid variables with short names like id
+src/main/java/com/app/entity/Bank.java:21:	CommentRequired:	CommentRequired: Field comments are required
+src/main/java/com/app/entity/Bank.java:23:	CommentRequired:	CommentRequired: Field comments are required
+src/main/java/com/app/entity/Bank.java:28:	CommentRequired:	CommentRequired: Field comments are required
+src/main/java/com/app/entity/Bank.java:34:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'id' is not assigned and could be declared final
+src/main/java/com/app/entity/Bank.java:34:	ShortVariable:	ShortVariable: Avoid variables with short names like id
+src/main/java/com/app/entity/Bank.java:42:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'bname' is not assigned and could be declared final
+src/main/java/com/app/entity/Bank.java:50:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'address' is not assigned and could be declared final
+src/main/java/com/app/entity/Bank.java:58:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'check' is not assigned and could be declared final
+src/main/java/com/app/entity/CheckBook.java:9:	UnnecessaryImport:	UnnecessaryImport: Unused import 'com.fasterxml.jackson.annotation.JsonManagedReference'
+src/main/java/com/app/entity/CheckBook.java:15:	CommentRequired:	CommentRequired: Class comments are required
+src/main/java/com/app/entity/CheckBook.java:15:	DataClass:	DataClass: The class 'CheckBook' is suspected to be a Data Class (WOC=0.000%, NOPA=0, NOAM=8, WMC=8)
+src/main/java/com/app/entity/CheckBook.java:19:	CommentRequired:	CommentRequired: Field comments are required
+src/main/java/com/app/entity/CheckBook.java:19:	ShortVariable:	ShortVariable: Avoid variables with short names like id
+src/main/java/com/app/entity/CheckBook.java:22:	CommentRequired:	CommentRequired: Field comments are required
+src/main/java/com/app/entity/CheckBook.java:25:	CommentRequired:	CommentRequired: Field comments are required
+src/main/java/com/app/entity/CheckBook.java:27:	CommentRequired:	CommentRequired: Field comments are required
+src/main/java/com/app/entity/CheckBook.java:33:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'id' is not assigned and could be declared final
+src/main/java/com/app/entity/CheckBook.java:33:	ShortVariable:	ShortVariable: Avoid variables with short names like id
+src/main/java/com/app/entity/CheckBook.java:41:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'name' is not assigned and could be declared final
+src/main/java/com/app/entity/CheckBook.java:49:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'address' is not assigned and could be declared final
+src/main/java/com/app/entity/CheckBook.java:57:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'bank' is not assigned and could be declared final
+src/main/java/com/app/repository/BankRepository.java:7:	CommentRequired:	CommentRequired: Class comments are required
+src/main/java/com/app/repository/CheckBookRespository.java:7:	CommentRequired:	CommentRequired: Class comments are required
+src/main/java/com/app/service/CheckBookService.java:15:	CommentRequired:	CommentRequired: Class comments are required
+src/main/java/com/app/service/CheckBookService.java:18:	CommentRequired:	CommentRequired: Field comments are required
+src/main/java/com/app/service/CheckBookService.java:20:	CommentRequired:	CommentRequired: Public method and constructor comments are required
+src/main/java/com/app/service/CheckBookService.java:20:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'check' is not assigned and could be declared final
+src/main/java/com/app/service/CheckBookService.java:27:	CommentRequired:	CommentRequired: Public method and constructor comments are required
+src/main/java/com/app/service/CheckBookService.java:31:	CommentRequired:	CommentRequired: Public method and constructor comments are required
+src/main/java/com/app/service/CheckBookService.java:31:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'id' is not assigned and could be declared final
+src/main/java/com/app/service/CheckBookService.java:31:	ShortVariable:	ShortVariable: Avoid variables with short names like id
+src/main/java/com/app/service/CheckBookService.java:35:	CommentRequired:	CommentRequired: Public method and constructor comments are required
+src/main/java/com/app/service/CheckBookService.java:35:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'updated' is not assigned and could be declared final
+src/main/java/com/app/service/CheckBookService.java:35:	ShortVariable:	ShortVariable: Avoid variables with short names like id
+src/main/java/com/app/service/CheckBookService.java:36:	LocalVariableCouldBeFinal:	LocalVariableCouldBeFinal: Local variable 'check' could be declared final
+src/main/java/com/app/service/CheckBookService.java:48:	CommentRequired:	CommentRequired: Public method and constructor comments are required
+src/main/java/com/app/service/CheckBookService.java:48:	MethodArgumentCouldBeFinal:	MethodArgumentCouldBeFinal: Parameter 'id' is not assigned and could be declared final
+src/main/java/com/app/service/CheckBookService.java:48:	ShortVariable:	ShortVariable: Avoid variables with short names like id
+src/test/java/com/app/CheckBookProgrammTests.java:7:	AtLeastOneConstructor:	AtLeastOneConstructor: Each class should declare at least one constructor
+src/test/java/com/app/CheckBookProgrammTests.java:7:	CommentRequired:	CommentRequired: Class comments are required
+src/test/java/com/app/CheckBookProgrammTests.java:10:	UncommentedEmptyMethodBody:	UncommentedEmptyMethodBody: Document empty method body
+src/test/java/com/app/CheckBookProgrammTests.java:10:	UnitTestShouldIncludeAssert:	UnitTestShouldIncludeAssert: This unit test should include assert() or fail()
